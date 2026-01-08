@@ -1,0 +1,106 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+project-env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Credentials and sensitive information
+local-settings.json
+*.key
+*.pem
+*.p12
+*.pfx
+.env
+.env.local
+secrets/
+credentials/
+
+# Logs
+*.log
+logs/*.log
+*.log.*
+log/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Project specific
+*.db
+*.sqlite
+*.sqlite3
+
+# Model files (large binary files)
+models/
+*.joblib
+*.pkl
+*.h5
+*.pb
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Data files (large datasets)
+data/
+
+# Config files (may contain sensitive information)
+config/
+!config/*.example
